@@ -12,7 +12,7 @@ export default defineConfig({
   // iOS 16.4 未満でも崩れないよう v5 までと同じ対象に戻す（build.target は Astro と競合するので触らない）
   vite: {
     build: {
-      cssTarget: ['edge88', 'firefox78', 'chrome87', 'safari14'],
+      cssTarget: ['edge88', 'firefox78', 'chrome88', 'safari14'],
     },
   },
 });
