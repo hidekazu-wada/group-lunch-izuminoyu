@@ -1,0 +1,10 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "redirects": [
+    {
+      "source": "/(.*)",
+      "destination": "https://izuminoyu.hamayouresort.com/group-use/lunch/",
+      "permanent": false
+    }
+  ]
+}
